@@ -1,0 +1,21 @@
+﻿# Configuration et secrets
+.env
+.env.*
+!.env.example
+config.php
+config.local.php
+*.log
+
+# Dépendances
+/vendor/
+/node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp

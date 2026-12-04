@@ -1,0 +1,1 @@
+body{background:#f3f6f9}.admin-list{display:grid;gap:12px}.admin-list>div{background:#fff;border:1px solid #e5e9ef;border-radius:14px;padding:20px;display:flex;justify-content:space-between;gap:20px}.admin-list span{color:#687586}.empty-state{background:#fff;border:1px dashed #ccd5df;border-radius:18px;padding:50px;text-align:center;color:#687586}

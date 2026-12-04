@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon espace | Gi.Code</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+    <div id="app-header"></div>
+<main><section class="page-hero"><span class="eyebrow">TABLEAU DE BORD</span><h1 id="studentName">Mon espace élève</h1><p>Suivez votre progression et retrouvez vos ressources.</p></section>
+<section class="section">
+<div class="dashboard-grid">
+<div class="stat-card"><span>Progression</span><strong id="progressValue">0%</strong></div><div class="stat-card"><span>Quiz réussis</span><strong id="quizValue">0</strong></div><div class="stat-card"><span>Certificats</span><strong id="certValue">0</strong></div>
+</div>
+<div class="cards">
+<article class="card"><span class="course-tag">MON PARCOURS</span><h2>Formation Gi.Code</h2><div class="progress"><span id="progressBar"></span></div><p id="progressText">Commencez votre parcours.</p><a class="btn btn-primary" href="cours.html">Continuer les cours</a></article>
+<article class="card"><span class="course-tag">ÉVALUATION</span><h2>Quiz</h2><p>Validez vos connaissances avec les quiz disponibles.</p><a class="btn btn-outline" href="quiz.html">Accéder aux quiz</a></article>
+<article class="card"><span class="course-tag">CERTIFICAT</span><h2>Mon certificat</h2><p>Après validation du parcours, générez votre certificat.</p><a class="btn btn-outline" href="certificat.html">Ouvrir le certificat</a></article>
+</div>
+</section>
+</main>
+<div id="app-footer">
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        
+        <title>Élèves | Gi.Code</title>
+        
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/dashboard.css">
+    
+    </head>
+<body>
+    <div id="app-header"></div>
+    <main>
+        <section class="page-hero"><span class="eyebrow">ADMIN</span><h1>Élèves</h1></section>
+        
+        <section class="section">
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Nom</th><th>Identifiant</th><th>Créé le</th></tr></thead>
+                    <tbody id="studentsTable"></tbody>
+                </table>
+            </div>
+            <div class="notice">Pour afficher les inscriptions de Google Sheets ici, renseigne l'URL de ton Apps Script dans <code>js/app.js<code>.
+
+            </div>
+        </section>
+    
+    </main>
+    
+    <div id="app-footer"></div>
+        
+        <script src="../js/app.js"></script>
+        <script src="../js/admin.js"></script>
+
+</body>
+</html>

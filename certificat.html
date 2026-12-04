@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Certificat | Gi.Code</title><link rel="stylesheet" href="css/style.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script></head>
+<body><div id="app-header"></div>
+<main><section class="page-hero"><span class="eyebrow">CERTIFICATION</span><h1>Votre certificat Gi.Code</h1><p>Renseignez les informations puis générez un certificat PDF de démonstration.</p></section>
+<section class="section narrow"><div class="card"><form id="certificateForm">
+<label>Nom complet<input id="certName" required placeholder="Prénom NOM"></label>
+<label>Formation<input id="certFormation" required value="Formation Gi.Code"></label>
+<label>Date<input id="certDate" type="date" required></label>
+<button class="btn btn-primary" type="submit">Générer le certificat PDF</button></form><p id="certMessage" class="message"></p></div></section></main>
+<div id="app-footer"></div><script src="js/app.js"></script><script src="js/certificat.js"></script></body></html>

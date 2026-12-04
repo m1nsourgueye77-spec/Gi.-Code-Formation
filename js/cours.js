@@ -1,0 +1,10 @@
+document.addEventListener("DOMContentLoaded",()=>{
+ document.querySelectorAll(".lesson-tab").forEach(tab=>{
+  tab.addEventListener("click",()=>{
+   document.querySelectorAll(".lesson-tab").forEach(x=>x.classList.remove("active"));
+   document.querySelectorAll(".lesson-panel").forEach(x=>x.classList.remove("active"));
+   tab.classList.add("active");
+   document.getElementById("lesson-"+tab.dataset.lesson)?.classList.add("active");
+  });
+ });
+});
